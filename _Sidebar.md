@@ -4,5 +4,4 @@
 - [[Installation]]
 - [[Usage]]
 - [[Contribution]]
-- [[FAQ]]
-- [[License]]
+- [[FAQs]]
