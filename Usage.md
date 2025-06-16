@@ -1,4 +1,4 @@
-## 📈 Usage
+# 📈 Usage
 
 To use the program, you can either run it in python or within a [Docker](https://www.docker.com/) container:
 
